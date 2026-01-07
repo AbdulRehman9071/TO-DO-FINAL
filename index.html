@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Modern To-Do App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+    <div class="card">
+        <h2>📝 My To-Do List</h2>
+
+        <div class="input-area">
+            <input type="text" id="input-box" placeholder="What’s on your mind today?">
+
+            <select id="priority">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+
+            <button class="add-btn" onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="list-container"></ul>
+
+        <div class="footer">
+            <span>Total: <b id="total">0</b></span>
+            <span>Done: <b id="done">0</b></span>
+            <span>Left: <b id="left">0</b></span>
+        </div>
+
+        <button class="clear-btn" onclick="clearDone()">Clear Completed</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
